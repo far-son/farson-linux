@@ -1,0 +1,20 @@
+# Minimal Farson Tint2 panel with Farson menu launcher.
+panel_monitor = all
+panel_position = bottom center horizontal
+panel_size = 100% 34
+panel_margin = 0 0
+panel_padding = 4 2 4
+panel_background_id = 1
+wm_menu = 1
+panel_dock = 0
+panel_layer = top
+panel_items = LTS
+launcher_padding = 4 4 8
+launcher_icon_size = 24
+launcher_item_app = /usr/share/applications/farson-menu.desktop
+taskbar_mode = single_desktop
+taskbar_padding = 2 2 2
+taskbar_background_id = 0
+systray_padding = 4 2 4
+clock_format = %H:%M
+clock_padding = 4 2

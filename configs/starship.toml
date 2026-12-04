@@ -1,0 +1,35 @@
+"$schema" = "https://starship.rs/config-schema.json"
+format = """
+[◆](fg:#ade0ff bg:#010d1c)\
+$username\
+[](bg:#77a1cb fg:#010d1c)\
+$directory\
+[](bg:#000f22 fg:#77a1cb)\
+$time\
+[](fg:#000f22)\
+$line_break$character"""
+
+add_newline = true
+
+[username]
+show_always = true
+style_user = "fg:#010d1c bg:#ade0ff"
+style_root = "fg:#010d1c bg:#ade0ff"
+format = "[ $user ]($style)"
+
+[directory]
+style = "fg:#010d1c bg:#77a1cb"
+format = "[ $path ]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[time]
+disabled = false
+time_format = "%R"
+style = "fg:#adf7fb bg:#000f22"
+format = "[ $time ]($style)"
+
+[character]
+success_symbol = "[➤](bold fg:#80aad3)"
+error_symbol = "[➤](bold fg:#ff4d4d)"
+vimcmd_symbol = "[➤](bold fg:#80aad3)"

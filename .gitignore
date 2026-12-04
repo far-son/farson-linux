@@ -1,0 +1,19 @@
+# Generated build outputs
+*.iso
+*.img
+*.deb
+*.log
+*.tmp
+*.swp
+build/*/chroot/
+build/*/binary/
+build/*/.build/
+build/*/cache/
+build/*/config/binary
+build/*/config/bootstrap
+build/*/config/chroot
+build/*/config/common
+build/*/config/source
+__pycache__/
+*.pyc
+.venv/

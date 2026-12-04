@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Farson Applications
+Comment=Open the Farson application menu
+Exec=jgmenu_run
+Icon=/usr/share/pixmaps/farson-logo.png
+Terminal=false
+Categories=System;

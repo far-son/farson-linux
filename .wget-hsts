@@ -1,0 +1,7 @@
+# HSTS 1.0 Known Hosts database for GNU Wget.
+# Edit at your own risk.
+# <hostname>	<port>	<incl. subdomains>	<created>	<max-age>
+raw.githubusercontent.com	0	0	1796380044	31536000
+far-linx.vercel.app	0	1	1796381678	63072000
+vercel.com	0	1	1796368356	31536000
+linux-farson.vercel.app	0	1	1796369101	63072000
